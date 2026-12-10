@@ -54,4 +54,8 @@ Grunnen er at fødselsnummer er en sensitiv og beskyttelsesverdig personopplysni
 
 Konklusjon: Modellen gjør det mulig å koble kunder og ansatte til supportsaker, samtidig som vi bør begrense lagringen av personopplysninger til det som er nødvendig.
 
+## Skjekkpunkt C
+ Startet med å instalere iis på SERVER01. Detter laget jeg enkel index.html fil for å kunne publiser den på nettsiden.
 
+![alt text](<test localhost nettside.PNG>)
+![alt text](<test på klient pc for nettside .png>)
